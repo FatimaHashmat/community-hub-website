@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title> Business Directory </title>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="Styles.css">
+	<style>
+		/*Page Load Animations*/
+		#hd1, .category{
+    			transform: translateX(-100%);
+   			opacity: 0;
+    			animation: slideInLeft 1s ease forwards;
+		}
+
+		#hd1{
+			animation-delay: 2.5s;
+		}
+
+		.category:nth-of-type(1){
+			animation-delay: 2.7s;
+		}
+		
+		.category:nth-of-type(1) .business-card{
+    			opacity: 0;
+    			animation: fadeIn 1s ease-in-out forwards;
+    			animation-delay: calc(2.9s + var(--i) * 0.25s);
+		}
+		
+		.category:nth-of-type(2){
+			animation-delay: 3.7s;
+		}
+	
+		.category:nth-of-type(2) .business-card{
+    			opacity: 0;
+    			animation: fadeIn 1s ease-in-out forwards;
+    			animation-delay: calc(3.9s + var(--i) * 0.25s);
+		}
+		
+		.category:nth-of-type(3){
+			animation-delay: 4.3s;
+		}
+
+
+		.category:nth-of-type(3) .business-card{
+    			opacity: 0;
+    			animation: fadeIn 1s ease-in-out forwards;
+    			animation-delay: calc(4.5s + var(--i) * 0.25s);
+		}
+	</style>
+</head>
+
+<body>
+	<div class="navarea">
+
+		<div id="logo" style="display: flex;flex-direction: row;gap: 0px;align-items:center;justify-content:center">
+			<img src="Logo.svg" style="height:80px;width:auto;margin-top:2px;">
+			<h1 style="margin:0;margin-left:-13px"> Hub </h1>
+		</div>
+
+		<div class="navbar">
+			<a href="Welcome.html">
+				<div style="--i: 1"> Welcome </div>
+			</a>
+			<a href="News.html">
+				<div style="--i: 2"> News </div>
+			</a>
+			<a href="Events.html">
+				<div style="--i: 3"> Events </div>
+			</a>
+			<a href="Business Directory.html">
+				<div style="--i: 4"> Business Directory </div>
+			</a>
+			<a href="Resource Center.html">
+				<div style="--i: 5"> Resource Center </div>
+			</a>
+			<a href="Contact.html">
+				<div style="--i: 6"> Contact & Feedback </div>
+			</a>
+		</div>
+		
+		<div style="display: flex;flex-direction: row;gap: 0px;align-items:center;justify-content:center">
+			<a href="Welcome.html">
+				<div class="button" style="margin-right:20px"> Join Us </div>
+			</a>
+			<input type="checkbox" id="dark">
+			<label for="dark" class="toggle"> 
+				<img src="moon.svg">
+				<img src="sun.svg">
+				<div class="ball"></div>
+			</label>
+		</div>
+	</div>
+	
+	<div style="display:flex;flex-direction:column;align-items:flex-start;justify-content: center;height:100%;width:100vw;margin-left:50px">
+		<h1 id="hd1" style="font-size:38px; color: var(--main-color-2); margin: 20px 0 20px 0"> Business Directory </h1>
+		<div class="category music" style="--i: 1"><h2>Restaurants</h2>
+			<div class="business-card" style="--i: 1">
+				<img src="b1.svg" class="business-logo">
+				<div>
+					<h3> Delicious Bites </h3>
+					<p> Enjoy gourmet meals prepared fresh daily. Family-friendly and vegan options available. </p>	
+					<p><strong> Contact: </strong> (021) 3456789 </p>
+				</div>
+			</div>
+
+			<div class="business-card" style="--i: 2">
+				<img src="b1.svg" class="business-logo">
+				<div>
+					<h3> The Pasta Place </h3>
+					<p> Authentic Italian cuisine featuring homemade pastas and sauces. </p>	
+					<p><strong> Contact: </strong> (021) 3426749 </p>
+				</div>
+			</div>
+
+			<div class="business-card" style="--i: 3">
+				<img src="b1.svg" class="business-logo">
+				<div>
+					<h3> Burgers & Bites </h3>
+					<p> Gourmet burgers with a variety of toppings and sides, made fresh to order.  </p>	
+					<p><strong> Contact: </strong> (021) 3452454 </p>
+				</div>
+			</div>
+		</div>
+
+		<div class="category culture"><h2>Retail Stores</h2>
+			<div class="business-card" style="--i: 1">
+				<img src="b2.svg"  class="business-logo">
+				<div>
+					<h3> Fashion Forward </h3>
+					<p> Stay trendy with our wide selection of clothing and accessories for all ages. </p>	
+					<p><strong> Contact: </strong> (021) 3532789 </p>
+				</div>
+			</div>
+
+			<div class="business-card" style="--i: 2">
+				<img src="b2.svg" class="business-logo">
+				<div>
+					<h3> Tech Stop </h3>
+					<p> Your one-stop shop for electronics, gadgets, and tech support services. </p>	
+					<p><strong> Contact: </strong> (021) 3456732 </p>
+				</div>
+			</div>
+		</div>
+
+		<div class="category tech"><h2>Services</h2>
+			<div class="business-card" style="--i: 1">
+				<img src="b3.svg"  class="business-logo">
+				<div>
+					<h3> Happy Paws </h3>
+					<p> Pet grooming and daycare services. Your pet's happiness is our priority! </p>	
+					<p><strong> Contact: </strong> (021) 3537789 </p>
+				</div>
+			</div>
+
+			<div class="business-card" style="--i: 2">
+				<img src="b3.svg" class="business-logo">
+				<div>
+					<h3> Green Thumb Landscaping </h3>
+					<p> Professional landscaping and gardening services for your home or business. </p>	
+					<p><strong> Contact: </strong> (042) 3422232 </p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+</body>
+</html>

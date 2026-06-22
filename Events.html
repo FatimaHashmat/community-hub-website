@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title> Events </title>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="Styles.css">
+	<style>
+		/*Page Load Animations*/
+		#hd1{
+    			transform: translateX(-100%);
+   			opacity: 0;
+    			animation: slideInLeft 1s ease forwards;
+			animation-delay: 2.5s;
+		}
+		
+		.event-card{
+			transform: translateX(-100%);
+  			opacity: 0;
+			animation: popIn 0.8s cubic-bezier(0.25, 1.5, 0.5, 1) forwards;
+			animation-delay: calc(2.6s + var(--i) * 0.175s);;
+		}
+	</style>
+</head>
+
+<body>
+
+	<div class="navarea">
+
+		<div id="logo" style="display: flex;flex-direction: row;gap: 0px;align-items:center;justify-content:center">
+			<img src="Logo.svg" style="height:80px;width:auto;margin-top:2px;">
+			<h1 style="margin:0;margin-left:-13px"> Hub </h1>
+		</div>
+
+		<div class="navbar">
+			<a href="Welcome.html">
+				<div style="--i: 1"> Welcome </div>
+			</a>
+			<a href="News.html">
+				<div style="--i: 2"> News </div>
+			</a>
+			<a href="Events.html">
+				<div style="--i: 3"> Events </div>
+			</a>
+			<a href="Business Directory.html">
+				<div style="--i: 4"> Business Directory </div>
+			</a>
+			<a href="Resource Center.html">
+				<div style="--i: 5"> Resource Center </div>
+			</a>
+			<a href="Contact.html">
+				<div style="--i: 6"> Contact & Feedback </div>
+			</a>
+		</div>
+		
+		<div style="display: flex;flex-direction: row;gap: 0px;align-items:center;justify-content:center">
+			<a href="Welcome.html">
+				<div class="button" style="margin-right:20px"> Join Us </div>
+			</a>
+			<input type="checkbox" id="dark">
+			<label for="dark" class="toggle"> 
+				<img src="moon.svg">
+				<img src="sun.svg">
+				<div class="ball"></div>
+			</label>
+		</div>
+	</div>
+	
+	<div style="display:flex;flex-direction:column;align-items:center;justify-content: center;height:100%;width:100vw;">
+		<h1 id="hd1" style="font-size:38px; color: var(--main-color-2); margin: 40px 0 40px 80px; align-self: flex-start"> Events </h1>
+		<div class="event-grid">
+			<div class="event-card music" style="--i: 1">
+				<h3> Acoustic Night </h3>
+				<p> Enjoy an intimate evening of acoustic performances by local artists and bands. </p>
+				<div class="event-details">
+					<p style="margin-top:12px"><strong> Date: </strong> December 15, 2024 </p>
+					<p><strong> Location: </strong> Auditorium </p>
+					<p><strong> Description: </strong> A cozy night filled with heartfelt music, perfect for all ages and music lovers. </p>
+				</div>
+			</div>
+
+			<div class="event-card fashion" style="--i: 2">
+    				<h3>Winter Showcase</h3>
+    				<p>Discover the latest winter trends from local designers.</p>
+   		 		<div class="event-details">
+        				<p style="margin-top:12px"><strong>Date:</strong> January 8, 2025</p>
+        				<p><strong>Location:</strong>  Main Hall</p>
+        				<p><strong>Description:</strong> A stunning fashion show featuring cozy and chic winter collections by up-and-coming designers.</p>
+    				</div>
+			</div>
+
+			<div class="event-card culture" style="--i: 3">
+    				<h3>Art Exhibition: Local Talent</h3>
+    				<p>Discover stunning artwork from the most creative minds in the community.</p>
+    				<div class="event-details">
+       					<p style="margin-top:12px"><strong>Date:</strong> January 30, 2025</p>
+        				<p><strong>Location:</strong> Art Gallery</p>
+        				<p><strong>Description:</strong> A showcase of paintings, sculptures, and photography by local artists.</p>
+   	 			</div>
+			</div>
+	
+			<div class="event-card tech" style="--i: 4">
+    				<h3>Tech Talk: Future of AI</h3>
+    				<p>Learn how AI is shaping the future from experts in the field.</p>
+    				<div class="event-details">
+        				<p style="margin-top:12px"><strong>Date:</strong> February 20, 2025</p>
+        				<p><strong>Location:</strong> Conference Room A</p>
+        				<p><strong>Description:</strong> A discussion about the latest advancements in artificial intelligence and its impact on society.</p>
+    				</div>
+			</div>
+			
+			<div class="event-card fashion" style="--i: 5">
+    				<h3>Spring Fashion Fair</h3>
+    				<p>Celebrate the latest spring collections from local designers.</p>
+    				<div class="event-details">
+        				<p style="margin-top:12px"><strong>Date:</strong> March 10, 2025</p>
+        				<p><strong>Location:</strong> Outdoor Garden</p>
+        				<p><strong>Description:</strong> A vibrant fair featuring spring-inspired outfits, accessories, and lively fashion displays.</p>
+    				</div>
+			</div>
+	
+			<div class="event-card music" style="--i: 6">
+    				<h3>Jazz & Blues Evening</h3>
+    				<p>Relax with soothing jazz and soulful blues from talented local musicians.</p>
+    				<div class="event-details">
+       					<p style="margin-top:12px"><strong>Date:</strong> March 25, 2025</p>
+        				<p><strong>Location:</strong> Outdoor Garden</p>
+        				<p><strong>Description:</strong> A delightful evening <br> featuring the smooth sounds of jazz and blues in a serene setting.</p>
+    				</div>
+			</div>
+
+			<div class="event-card culture" style="--i: 7">
+    				<h3>Cultural Heritage Night</h3>
+    				<p>Celebrate the diverse cultures of the community through music and food.</p>
+    				<div class="event-details">
+        				<p style="margin-top:12px"><strong>Date:</strong> April 5, 2025</p>
+        				<p><strong>Location:</strong> Main Hall</p>
+        				<p><strong>Description:</strong> A vibrant celebration of traditional and modern cultural expressions from the local community.</p>
+    				</div>
+			</div>
+			
+			<div class="event-card tech" style="--i: 8">
+			    	<h3>Coding for Kids Workshop</h3>
+			    	<p>Teach your kids the basics of programming in a fun way.</p>
+			    	<div class="event-details">
+					<p style="margin-top:12px"><strong>Date:</strong> April 20, 2025</p>
+					<p><strong>Location:</strong> Computer Lab</p>
+					<p><strong>Description:</strong> A workshop designed for children to learn foundational coding <br> skills through hands-on activities.</p>
+			    	</div>
+			</div>
+			
+			<div class="event-card fashion" style="--i: 9">
+    				<h3>Fashion for the Future</h3>
+    				<p>Explore sustainable and eco-friendly fashion trends.</p>
+		    		<div class="event-details">
+					<p style="margin-top:12px"><strong>Date:</strong> May 5, 2025</p>
+					<p><strong>Location:</strong> Auditorium</p>
+					<p><strong>Description:</strong> A fashion show and panel discussion on sustainability in the fashion industry.</p>
+		    		</div>
+			</div>
+
+			<div class="event-card music" style="--i: 10">
+    				<h3>Rock in the Park</h3>
+    				<p>Experience electrifying rock performances by local bands.</p>
+    				<div class="event-details">
+        				<p style="margin-top:12px"><strong>Date:</strong> May 20, 2025</p>
+        				<p><strong>Location:</strong> Outdoor Garden</p>
+        				<p><strong>Description:</strong> A high-energy evening of <br> live rock music, food, and fun under the stars.</p>
+    				</div>
+			</div>
+
+			<div class="event-card fashion" style="--i: 11">
+    				<h3>Summer Fashion Fiesta</h3>
+    				<p>Discover vibrant summer outfits and accessories from local designers.</p>
+    				<div class="event-details">
+        				<p style="margin-top:12px"><strong>Date:</strong> June 1, 2025</p>
+        				<p><strong>Location:</strong> Main Hall</p>
+        				<p><strong>Description:</strong> A colorful showcase of summer-inspired fashion collections and trends.</p>
+    				</div>
+			</div>
+
+			<div class="event-card culture" style="--i: 12">
+    				<h3>Photography Workshop</h3>
+    				<p>Learn photography techniques from experienced professionals.</p>
+    				<div class="event-details">
+        				<p style="margin-top:12px"><strong>Date:</strong> June 10, 2025</p>
+        				<p><strong>Location:</strong> Workshop Room</p>
+        				<p><strong>Description:</strong> A hands-on workshop for beginners and enthusiasts to explore the art of photography.</p>
+    				</div>
+			</div>
+
+			<div class="event-card tech" style="--i: 13">
+    				<h3>Startup Pitch Night</h3>
+    				<p>Watch local entrepreneurs pitch innovative ideas to the community.</p>
+    				<div class="event-details">
+        				<p style="margin-top:12px"><strong>Date:</strong> June 15, 2025</p>
+        				<p><strong>Location:</strong> Auditorium</p>
+        				<p><strong>Description:</strong> An engaging event where startups present their ideas to potential supporters and the community.</p>
+    				</div>
+			</div>
+
+			<div class="event-card fashion" style="--i: 14">
+    				<h3>Fashion for the Future</h3>
+    				<p>Explore sustainable and eco-friendly fashion trends.</p>
+    				<div class="event-details">
+        				<p style="margin-top:12px"><strong>Date:</strong> July 10, 2025</p>
+        				<p><strong>Location:</strong> Auditorium</p>
+        				<p><strong>Description:</strong> A fashion show and panel discussion on sustainability in the fashion industry.</p>
+    				</div>
+			</div>
+
+			<div class="event-card music" style="--i: 15">
+   				<h3>Classical Strings Evening</h3>
+    				<p>Enjoy a night of serene classical music by talented musicians.</p>
+    				<div class="event-details">
+        				<p style="margin-top:12px"><strong>Date:</strong> July 25, 2025</p>
+        				<p><strong>Location:</strong> Auditorium</p>
+        				<p><strong>Description:</strong> A peaceful evening featuring classical string ensembles and solo performances.</p>
+    				</div>
+			</div>
+
+			<div class="event-card culture" style="--i: 16">
+   				<h3>Pottery & Crafts Workshop</h3>
+    				<p>Unleash your creativity by learning <br> pottery and crafting techniques.</p>
+    				<div class="event-details">
+        				<p style="margin-top:12px"><strong>Date:</strong> August 5, 2025</p>
+        				<p><strong>Location:</strong> Workshop Room</p>
+        				<p><strong>Description:</strong> A hands-on workshop to create beautiful pottery and crafts guided by experienced instructors.</p>
+    				</div>
+			</div>
+		</div>
+	</div>
+
+</body>
+</html>

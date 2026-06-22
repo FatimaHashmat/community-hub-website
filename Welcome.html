@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title> Welcome </title>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="Styles.css">
+	<style>
+		/*Page Load Animations*/
+		
+		.heading, .heading div, p, .button2, #heading2{
+    			transform: translateX(-100%);
+   			opacity: 0;
+    			animation: slideInLeft 1s ease forwards;
+		}
+
+		.heading{
+    			animation-delay: 2.5s;
+		}
+
+		.heading div{
+    			animation-delay: 2.7s;
+		}
+
+		p{
+			animation-delay: 3s;
+		}
+
+		.button2{
+    			animation-delay: 3.3s;
+		}
+
+		img[src="welcome.gif"]{
+    			transform: scale(0);
+    			opacity: 0;
+    			animation: popIn 0.8s cubic-bezier(0.25, 1.5, 0.5, 1) forwards;
+    			animation-delay: 3.4s;
+		}
+
+		#heading2{
+    			animation-delay: 3.2s;
+		}
+
+		.featured{
+			transform: translateX(-100%);
+  			opacity: 0;
+			animation: popIn 0.8s cubic-bezier(0.25, 1.5, 0.5, 1) forwards;
+			animation-delay: 3.7s;
+		}
+
+		.featured .card{
+   			opacity: 0;
+    			animation: fadeIn 1s ease-in-out forwards;
+			animation-delay: calc(3.75s + var(--i) * 0.3s);
+		}
+	</style>
+</head>
+
+<body>
+	<div class="navarea">
+
+		<div id="logo" style="display: flex;flex-direction: row;gap: 0px;align-items:center;justify-content:center">
+			<img src="Logo.svg" style="height:80px;width:auto;margin-top:2px;">
+			<h1 style="margin:0;margin-left:-13px"> Hub </h1>
+		</div>
+
+		<div class="navbar">
+			<a href="Welcome.html">
+				<div style="--i: 1"> Welcome </div>
+			</a>
+			<a href="News.html">
+				<div style="--i: 2"> News </div>
+			</a>
+			<a href="Events.html">
+				<div style="--i: 3"> Events </div>
+			</a>
+			<a href="Business Directory.html">
+				<div style="--i: 4"> Business Directory </div>
+			</a>
+			<a href="Resource Center.html">
+				<div style="--i: 5"> Resource Center </div>
+			</a>
+			<a href="Contact.html">
+				<div style="--i: 6"> Contact & Feedback </div>
+			</a>
+		</div>
+		
+		<div style="display: flex;flex-direction: row;gap: 0px;align-items:center;justify-content:center">
+			<a href="Welcome.html">
+				<div class="button" style="margin-right:20px"> Join Us </div>
+			</a>
+			<input type="checkbox" id="dark">
+			<label for="dark" class="toggle"> 
+				<img src="moon.svg">
+				<img src="sun.svg">
+				<div class="ball"></div>
+			</label>
+		</div>
+	</div>
+
+	<div style="display:flex;flex-direction:row;margin-left:80px;margin-top:75px;gap:100px;">
+		<div>
+			<div class="heading"> Welcome to <br> <div id="title" style="color: var(--main-color-2);margin-top:-8px"> The Community Hub </div></div>
+			<p>Connect, collaborate, and create together in our vibrant virtual space.</p>
+			<a href="News.html">
+				<div class="button2" style="display: inline-block;margin-top:15px"> Explore Latest News </div>
+			</a>
+		</div>
+		
+		<img src="welcome.gif" style="width:600px;height:auto;margin-top:15px"></img>
+	</div>
+	
+	<h1 id="heading2" style="margin-left:80px;margin-top:7px"> Featured: </h1>
+	
+	<div class="featured">
+		<a href="Business Directory.html">
+			<div class="card" style="--i: 1">
+				<img style="width:50%" src="featured1.svg">
+				<h3>Popular Spots</h3>
+				<p>Discover the most visited places in our community.</p>
+			</div>
+		</a>
+		<a href="News.html">
+			<div class="card" style="--i: 2">
+				<img style="width:52%" src="featured2.svg">
+				<h3>Announcements</h3>
+				<p>Stay up to date with the latest news.</p>
+			</div>
+		</a>
+		<a href="Events.html">
+			<div class="card" style="--i: 3">
+				<img style="width:45%" src="featured3.svg">
+				<h3>Upcoming Events</h3>
+				<p>Check out upcoming events and get involved.</p>
+			</div>
+		</a>
+	</div>
+	
+</body>
+</html>

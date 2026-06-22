@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title> Resource Center </title>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="Styles.css">
+	<style>
+		/*Page Load Animations*/
+		#hd1, .tabs{
+    			transform: translateX(-100%);
+   			opacity: 0;
+    			animation: slideInLeft 1s ease forwards;
+		}
+
+		#hd1{
+			animation-delay: 2.5s;
+		}
+
+		.tabs{
+			animation-delay: 2.7s;
+		}
+
+		.tab{
+    			opacity: 0;
+			animation: popIn 0.8s cubic-bezier(0.25, 1.5, 0.5, 1) forwards;
+    			animation-delay: calc(2.9s + var(--i) * 0.25s);
+		}
+	</style>
+</head>
+
+<body>
+	<div class="navarea">
+
+		<div id="logo" style="display: flex;flex-direction: row;gap: 0px;align-items:center;justify-content:center">
+			<img src="Logo.svg" style="height:80px;width:auto;margin-top:2px;">
+			<h1 style="margin:0;margin-left:-13px"> Hub </h1>
+		</div>
+
+		<div class="navbar">
+			<a href="Welcome.html">
+				<div style="--i: 1"> Welcome </div>
+			</a>
+			<a href="News.html">
+				<div style="--i: 2"> News </div>
+			</a>
+			<a href="Events.html">
+				<div style="--i: 3"> Events </div>
+			</a>
+			<a href="Business Directory.html">
+				<div style="--i: 4"> Business Directory </div>
+			</a>
+			<a href="Resource Center.html">
+				<div style="--i: 5"> Resource Center </div>
+			</a>
+			<a href="Contact.html">
+				<div style="--i: 6"> Contact & Feedback </div>
+			</a>
+		</div>
+		
+		<div style="display: flex;flex-direction: row;gap: 0px;align-items:center;justify-content:center">
+			<a href="Welcome.html">
+				<div class="button" style="margin-right:20px"> Join Us </div>
+			</a>
+			<input type="checkbox" id="dark">
+			<label for="dark" class="toggle"> 
+				<img src="moon.svg">
+				<img src="sun.svg">
+				<div class="ball"></div>
+			</label>
+		</div>
+	</div>
+	
+	<div style="display:flex;flex-direction:column;align-items:flex-start;justify-content: center;height:100%;width:100vw;margin-left:50px">
+		<h1 id="hd1" style="font-size:38px; color: var(--main-color-2); margin: 20px 0 20px 0"> Resource Center </h1>
+		<div class="tabs">
+			<input name="tab" type="radio" id="tab1">
+			<label for="tab1" class="tab" style="--i: 1"> Health Resources </label>
+			<input name="tab" type="radio" id="tab2">
+			<label for="tab2" class="tab" style="--i: 2"> Educational Resources </label>
+			<input name="tab" type="radio" id="tab3">
+			<label for="tab3" class="tab" style="--i: 3"> Financial Resources </label>
+		</div>
+
+		<div class="tab-content t1">
+			<h3> Health Resources </h3>
+			<p> In today's world, having access to reliable health information is more important than ever. Whether you're looking for <br> guidance on 				preventive care, dealing with illness, or simply staying up-to-date on health trends, these trusted organizations provide critical resources for 			individuals and health professionals alike. </p>
+			<ul>
+                    		<li><a href="https://www.who.int/" target="_blank">World Health Organization</a></li>
+                    		<li><a href="https://www.cdc.gov/" target="_blank">Centers for Disease Control and Prevention</a></li>
+                    		<li><a href="https://www.nhs.uk/" target="_blank">National Health Service (UK)</a></li>
+                	</ul>
+			<p> The World Health Organization (WHO) provides global leadership on public health issues. <br> The CDC offers essential information and updates 			on disease prevention in the United States. <br> The National Health Service (NHS) provides public health services to the UK population and 				supports well-being programs. </p>
+		</div>
+
+		<div class="tab-content t2">
+			<h3> Educational Resources </h3>
+			<p> Education is a lifelong journey, and there are countless resources available to help individuals improve their knowledge and skills. <br> 				Whether you're looking to enhance your professional abilities, explore new subjects, or gain certifications, the following platforms offer 
+			<br> free and paid courses in a variety of fields. </p>
+			<ul>
+                    		<li><a href="https://www.khanacademy.org/" target="_blank">Khan Academy</a></li>
+                    		<li><a href="https://www.edx.org/" target="_blank">edX Online Courses</a></li>
+                    		<li><a href="https://www.coursera.org/" target="_blank">Coursera</a></li>
+                	</ul>
+			<p> Khan Academy provides a comprehensive collection of free online courses and educational materials for students at all levels. 
+			<br> edX offers a wide array of university-level courses, many of which are free to audit. 
+			<br> Coursera partners with universities and organizations worldwide to offer certifications and courses across a broad range of subjects. </p>
+		</div>
+
+		<div class="tab-content t3">
+			<h3> Financial Resources </h3>
+			<p> Managing personal finances effectively is crucial for long-term financial health. These platforms offer insightful resources for
+			<br> budgeting, investing, saving, and making informed financial decisions. Whether you're just starting out or already managing a 
+			<br> portfolio, these tools provide valuable guidance for making better financial decisions. </p>
+			<ul>
+                    		<li><a href="https://www.investopedia.com/" target="_blank">Investopedia</a></li>
+                    		<li><a href="https://www.mint.com/" target="_blank">Mint Personal Finance</a></li>
+                    		<li><a href="https://www.nerdwallet.com/" target="_blank">NerdWallet</a></li>
+                	</ul>
+			<p> Investopedia is a leading source for financial education, with a comprehensive dictionary, guides, and market analysis. 
+			<br> Mint offers a free, easy-to-use personal finance tool for budgeting and tracking spending. 
+			<br> NerdWallet provides financial advice, reviews, and tools for optimizing credit cards, loans, and savings. </p>
+		</div>
+
+	</div>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title> Contact & Feedback </title>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="Styles.css">
+	<style>
+		/*Page Load Animations*/
+		#hd1, #hd2, .form{
+    			transform: translateX(-100%);
+   			opacity: 0;
+    			animation: slideInLeft 1s ease forwards;
+		}
+		
+		#hd1{
+			animation-delay: 2.5s;
+		}
+		
+		.form{
+			animation-delay: 2.7s;
+		}
+		
+		.form div{
+			opacity: 0;
+			animation: popIn 0.8s cubic-bezier(0.25, 1.5, 0.5, 1) forwards;
+    			animation-delay: calc(2.9s + var(--i) * 0.25s);
+		}
+		
+		#hd2{
+			animation-delay: 4.5s;
+		}
+
+		iframe{
+			opacity: 0;
+			animation: popIn 0.8s cubic-bezier(0.25, 1.5, 0.5, 1) forwards;
+    			animation-delay: 4.7s;
+		}
+
+	</style>
+</head>
+
+<body>
+	<div class="navarea">
+
+		<div id="logo" style="display: flex;flex-direction: row;gap: 0px;align-items:center;justify-content:center">
+			<img src="Logo.svg" style="height:80px;width:auto;margin-top:2px;">
+			<h1 style="margin:0;margin-left:-13px"> Hub </h1>
+		</div>
+
+		<div class="navbar">
+			<a href="Welcome.html">
+				<div style="--i: 1"> Welcome </div>
+			</a>
+			<a href="News.html">
+				<div style="--i: 2"> News </div>
+			</a>
+			<a href="Events.html">
+				<div style="--i: 3"> Events </div>
+			</a>
+			<a href="Business Directory.html">
+				<div style="--i: 4"> Business Directory </div>
+			</a>
+			<a href="Resource Center.html">
+				<div style="--i: 5"> Resource Center </div>
+			</a>
+			<a href="Contact.html">
+				<div style="--i: 6"> Contact & Feedback </div>
+			</a>
+		</div>
+		
+		<div style="display: flex;flex-direction: row;gap: 0px;align-items:center;justify-content:center">
+			<a href="Welcome.html">
+				<div class="button" style="margin-right:20px"> Join Us </div>
+			</a>
+			<input type="checkbox" id="dark">
+			<label for="dark" class="toggle"> 
+				<img src="moon.svg">
+				<img src="sun.svg">
+				<div class="ball"></div>
+			</label>
+		</div>
+	</div>
+
+	<div style="display:flex;flex-direction:row;gap:20px">
+		<div style="display:flex;flex-direction:column;align-items:flex-start;justify-content: center;height:100%;width:40vw;margin-left:50px">
+			<h1 id="hd1" style="font-size:38px; color: var(--main-color-2); margin: 20px 0 15px 0"> Contact & Feedback </h1>
+			<form class="form">
+				<div style="--i: 1">
+					<h3>Full Name:</h3>
+					<input type="text" required pattern="[A-Za-z\s]+" placeholder="Enter your full name">
+				</div>
+				<div style="--i: 2">
+					<h3>Email Address:</h3>
+					<input type="email" required placeholder="Enter your email address">
+				</div>
+				<div style="--i: 3">
+					<h3>Phone Number:</h3>
+					<input type="tel" pattern="^\+?[0-9\s\-]+$" required placeholder="Enter your phone number (e.g., +123456789)">
+				</div>
+				<div style="--i: 4">
+					<h3>Subject:</h3>
+					<input type="text" required placeholder="Enter the subject of your message">
+				</div>
+				<div style="--i: 5">
+					<h3>Preferred Contact Method:</h3>
+					<select required>
+                    				<option value="" disabled selected hidden>Select a contact method</option>
+                    				<option value="email">Email</option>
+                    				<option value="phone">Phone</option>
+                    				<option value="either">Either</option>
+                			</select>
+				</div>
+				<div style="--i: 6">
+					<h3>Your Feedback:</h3>
+					<textarea rows="6" required placeholder="Enter your feedback or suggestions"></textarea>
+				</div>
+				
+				<div style="align-self: center;width: 90%;margin-left:20px;--i: 7">
+					<button type="submit" class="submit-button">Submit</button>
+				</div>
+			</form>
+		</div>
+		
+		<div style="display:flex;flex-direction:column;align-items:flex-start;justify-content: center;height:100%;width:50vw;margin-left:50px">
+			<h1 id="hd2" style="font-size:38px; color: var(--main-color-2); margin: 20px 0 15px 0"> Find Us Here: </h1>
+			<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2888.6740170364425!2d74.35818471540326!3d31.52038628136558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!				4f13.1!3m3!1m2!1s0x391905a66f7ad4d7%3A0x6d21072b1ef3f529!2sDHA%20Lahore%2C%20Lahore%2C%20Punjab%2C%20Pakistan!5e0!3m2!1sen!2sus!4v1634771460185!5m2!1sen!2sus" 				allowfullscreen="">
+			</iframe>
+		</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title> News </title>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="Styles.css">
+	<style>
+	/*Page Load Animations*/
+		#hd1, #hd2, .news, .carousel{
+    			transform: translateX(-100%);
+   			opacity: 0;
+    			animation: slideInLeft 1s ease forwards;
+		}
+		
+		#hd1{
+    			animation-delay: 2.5s;
+		}
+		
+		.news{
+    			animation-delay: 2.8s;
+		}
+	
+		.news .article{
+			transform: scale(0);
+    			opacity: 0;
+    			animation: popIn 0.8s cubic-bezier(0.25, 1.5, 0.5, 1) forwards;
+    			animation-delay: calc(3s + var(--i) * 0.25s);
+		}
+
+		#hd2{
+    			animation-delay: 4.4s;
+		}
+		
+		.carousel{
+			animation-delay: 5s;
+		}
+	</style>
+</head>
+
+<body>
+	<div class="navarea">
+
+		<div id="logo" style="display: flex;flex-direction: row;gap: 0px;align-items:center;justify-content:center">
+			<img src="Logo.svg" style="height:80px;width:auto;margin-top:2px;">
+			<h1 style="margin:0;margin-left:-13px"> Hub </h1>
+		</div>
+
+		<div class="navbar">
+			<a href="Welcome.html">
+				<div style="--i: 1"> Welcome </div>
+			</a>
+			<a href="News.html">
+				<div style="--i: 2"> News </div>
+			</a>
+			<a href="Events.html">
+				<div style="--i: 3"> Events </div>
+			</a>
+			<a href="Business Directory.html">
+				<div style="--i: 4"> Business Directory </div>
+			</a>
+			<a href="Resource Center.html">
+				<div style="--i: 5"> Resource Center </div>
+			</a>
+			<a href="Contact.html">
+				<div style="--i: 6"> Contact & Feedback </div>
+			</a>
+		</div>
+		
+		<div style="display: flex;flex-direction: row;gap: 0px;align-items:center;justify-content:center">
+			<a href="Welcome.html">
+				<div class="button" style="margin-right:20px"> Join Us </div>
+			</a>
+			<input type="checkbox" id="dark">
+			<label for="dark" class="toggle"> 
+				<img src="moon.svg">
+				<img src="sun.svg">
+				<div class="ball"></div>
+			</label>
+		</div>
+	</div>
+	
+	<div style="display:flex;flex-direction:column;align-items:flex-start;justify-content: center;height:100%;width:100vw;margin-left:50px">
+		<h1 id="hd1" style="font-size:38px; color: var(--main-color-2); margin: 25px 0"> News </h1>
+		<div class="news">
+			<div class="article" style="--i: 1">
+				<input type="checkbox" id="news1">
+				<label for="news1" class="a-title">1. Community Garden Thrives with Record Harvest</label>
+				<div class="a-content"> <p> The community garden has become the talk of the town after producing a record-breaking harvest this season. 				Volunteers and residents worked tirelessly to grow a variety of vegetables, including tomatoes, cucumbers, and peppers.
+				<br><br>
+				“This year’s success is due to consistent watering, organic compost, and a lot of teamwork,” said garden coordinator Humayoon.
+				<br><br>
+				To celebrate, the community is hosting a “Harvest Festival” this Saturday, where free produce will be distributed, and gardening workshops 				will be held for beginners. Residents are encouraged to join in and learn how to grow their own vegetables at home. </p>
+				</div>
+			</div>
+
+			<div class="article" style="--i: 2">
+				<input type="checkbox" id="news2">
+				<label for="news2" class="a-title">2. Local Library Extends Hours to Support Students and Families</label>
+				<div class="a-content"> <p> In response to community feedback, the local library has announced extended operating hours. Starting next 					week, the library will remain open until 9 PM on weekdays, allowing students and working families more time to access its resources.
+				<br><br>
+				“We want to ensure everyone has equal opportunities to learn and grow,” said librarian Ammar.
+				<br><br>
+				The library will also offer free Wi-Fi zones and a new series of evening workshops, including career counseling and computer basics. Be 				sure to check out the updated schedule on the library’s website. </p>
+				</div>
+			</div>
+
+			<div class="article" style="--i: 3">
+				<input type="checkbox" id="news3">
+				<label for="news3" class="a-title">3. Lost Dog Max Reunited with Owner After Week-Long Search</label>
+				<div class="a-content"> <p> Max, a playful Labrador who went missing last week, has been reunited with his owner, thanks to the efforts of 				community members. After days of searching, Max was found happily sitting outside the local bakery, enjoying leftover pastries.
+				<br><br>
+				Owner Fatima Usman expressed her gratitude, saying, “I’m overwhelmed by the kindness of our neighbors who helped spread the word and kept 				an eye out for Max.”
+				<br><br>
+				This incident has sparked the idea of creating a “Lost and Found Pets” group in the community to help reunite missing pets with their 					families more quickly. </p>
+				</div>
+			</div>
+
+			<div class="article" style="--i: 4">
+    				<input type="checkbox" id="news4">
+    				<label for="news4" class="a-title">4. Community Hosts Clean-Up Drive to Beautify Neighborhood</label>
+    				<div class="a-content"> <p> Over 50 residents participated in a clean-up drive organized by the local community council this weekend. 					Volunteers focused on cleaning the central park, repainting benches, and planting new flowers.
+            			<br><br>
+            			“It’s amazing to see so many people come together to improve our shared spaces,” said council member Zunnoon.
+            			<br><br>
+            			The council plans to host monthly clean-up events to maintain the improved environment. Residents can sign up for the next event on the 				community’s official website.
+        			</p>
+    				</div>
+			</div>
+
+			<div class="article" style="--i: 5">
+    				<input type="checkbox" id="news5">
+    				<label for="news5" class="a-title">5. Local Youth Win Regional Science Competition</label>
+    				<div class="a-content"> <p> A team of high school students from our community has won first place in the regional science competition with 				their project on sustainable water purification techniques.
+            			<br><br>
+            			The team, led by student Aisha Malik, impressed the judges with their innovative solution to reduce waterborne diseases using cost-					effective materials.
+            			<br><br>
+            			The school principal announced a celebration assembly to honor the students' achievement and encouraged others to follow their example of 				innovation and hard work.
+        			</p>
+    				</div>
+			</div>
+		</div> 
+		<h1 id="hd2" style="font-size:38px; color: var(--main-color-2); margin: 25px 0"> Announcements </h1>
+		<div class="carousel" style="margin-left:10px">
+			<div class="item" style="--n: 1"> 
+				<img src="a1.png">
+				<h4> Community Cleanup Drive </h4>
+				<p> Join us this Saturday at 9 AM for a cleanup drive at Central Park. Let’s make our community sparkle! </p>
+			</div>
+			<div class="item" style="--n: 2"> 
+				<img src="a2.png">
+				<h4> Library Hours Extended </h4>
+				<p> Starting next week, the library will remain open until 9 PM on weekdays. Perfect for late-night studying! </p>
+			</div>
+			<div class="item" style="--n: 3"> 
+				<img src="a3.png">
+				<h4> Free Health Camp </h4>
+				<p> A free health checkup camp will be held at the Community Hall on Sunday from 10 AM to 3 PM. All are welcome! </p>
+			</div>
+			<div class="item" style="--n: 4"> 
+				<img src="a4.png">
+				<h4> Annual Bake Sale </h4>
+				<p> Don’t miss the Annual Bake Sale <br> this Friday! Proceeds go to supporting the local animal shelter. </p>
+			</div>
+			<div class="item" style="--n: 5"> 
+				<img src="a5.png">
+				<h4> Workshop on Digital Skills </h4>
+				<p> Sign up for our free Digital Skills Workshop this Thursday. Learn the basics of online tools and safety. </p>
+			</div>
+			<div class="item" style="--n: 6"> 
+				<img src="a6.png">
+				<h4> New Dog Park Opening </h4>
+				<p> The new dog park is opening this weekend! Bring your furry friends <br> for some fun and treats. </p>
+			</div>
+			<div class="item" style="--n: 7"> 
+				<img src="a7.png">
+				<h4> Volunteer for Food Drive </h4>
+				<p> Volunteers needed for the Holiday <br> Food Drive. Help us distribute food <br> to those in need. Sign up today! </p>
+			</div>
+			<div class="item" style="--n: 8"> 
+				<img src="a8.png">
+				<h4> Local Art Exhibition </h4>
+				<p> Check out stunning works by local artists at the Art Exhibition this weekend at the Town Hall. </p>
+			</div>
+		</div>
+	</div>
+
+</body>
+</html>
